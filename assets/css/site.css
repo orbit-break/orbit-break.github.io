@@ -490,7 +490,8 @@ p {
   transition:transform .4s;
 }
 
-.planet-card:hover img {
+.planet-card:hover img,
+.planet-card:hover .catalog-art {
   transform:rotate(8deg) scale(1.04);
 }
 
@@ -1101,7 +1102,9 @@ select {
     animation:none!important;
     transition:none!important;
   }
-  .planet-card:hover img,.button:hover {
+  .planet-card:hover img,
+  .planet-card:hover .catalog-art,
+  .button:hover {
     transform:none;
   }
 }
@@ -1243,6 +1246,7 @@ select {
   align-self: center;
   flex-shrink: 0;
   margin: 0 auto 16px;
+  transition: transform .4s;
 }
 
 .moon-orbit-track {
